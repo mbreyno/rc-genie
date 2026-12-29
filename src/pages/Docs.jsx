@@ -109,7 +109,8 @@ function CreatingAReport() {
         Enter the S-corporation owner's first and last name, the company name, and the
         report year. The report year is typically the tax year for which you are
         documenting reasonable compensation. RC Genie supports up to six years of
-        lookback, so you can create prior-year reports as needed.
+        lookback, so you can create prior-year reports as needed. Starting October 1,
+        you can also select the upcoming year to plan ahead.
       </p>
 
       <h2>Step 2 — Hours & Location</h2>

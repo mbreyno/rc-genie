@@ -1,6 +1,7 @@
-const YEAR_OPTIONS = Array.from({ length: 6 }, (_, i) => new Date().getFullYear() - i)
+import { getReportYearOptions } from '../../utils/reportYears'
 
 export default function Step1ClientInfo({ data, updateData, next }) {
+  const yearOptions = getReportYearOptions()
   const valid = data.clientFirstName.trim() && data.clientLastName.trim() && data.companyName.trim()
 
   return (
@@ -44,7 +45,7 @@ export default function Step1ClientInfo({ data, updateData, next }) {
             value={data.reportYear}
             onChange={e => updateData({ reportYear: parseInt(e.target.value) })}
           >
-            {YEAR_OPTIONS.map(y => (
+            {yearOptions.map(y => (
               <option key={y} value={y}>{y}</option>
             ))}
           </select>

@@ -39,7 +39,7 @@ export default function Step6Review({ data, prev, onGenerate, generating }) {
             ['Location',  data.msaName ? `${data.msaName}, ${data.stateName}` : data.stateName],
             ['Industry',  data.industryLabel],
             ['Hours/yr',  data.hoursWorked.toLocaleString()],
-            ['Year',      new Date().getFullYear()],
+            ['Year',      data.reportYear],
           ].map(([k, v]) => (
             <div key={k}>
               <div className="text-gray-500">{k}</div>
